@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Neon Arcade — Web Mini-Games</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+<header class="topbar">
+    <div class="brand">
+        <h1>NEON ARCADE</h1>
+        <span class="tag">Click a tile to jump in</span>
+    </div>
+    <button id="hub-btn" class="secondary hidden">← All Games</button>
+</header>
+
+<main id="hub-view" class="hub-container">
+    <div id="game-grid" class="game-grid"></div>
+</main>
+
+<section id="stage-view" class="stage-container hidden">
+    <div class="stage-bar">
+        <div>
+            <strong id="stage-title"></strong>
+            <span id="stage-controls" class="controls-hint"></span>
+        </div>
+        <div class="stage-stats">
+            <span id="stage-score">SCORE: 0</span>
+            <span id="stage-best">BEST: 0</span>
+            <button id="restart-btn" class="small">Restart</button>
+        </div>
+    </div>
+
+    <div class="canvas-wrap">
+        <canvas id="game-canvas" width="960" height="680"></canvas>
+        <div id="overlay" class="overlay hidden">
+            <div class="overlay-card">
+                <h2 id="overlay-title">GAME OVER</h2>
+                <p id="overlay-score"></p>
+                <p id="overlay-best"></p>
+                <div class="overlay-actions">
+                    <button id="play-again-btn">Play Again</button>
+                    <button id="back-hub-btn" class="secondary">Game Hub</button>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<script src="arcade.js"></script>
+</body>
+</html>
